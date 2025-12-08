@@ -11,9 +11,6 @@ import java.util.List;
 import java.util.Optional;
 import java.util.Scanner;
 
-/**
- * Aplicação console com menus, catálogo por categorias (A), opção de voltar e finalizar compra.
- */
 public class Main {
     public static void main(String[] args) {
         Catalogo catalogo = new Catalogo();
