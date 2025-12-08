@@ -23,7 +23,7 @@ public class Main {
             int opc = FuncoesEstruturadas.lerOpcao(scanner);
             switch (opc) {
                 case 1:
-                    // Ver catálogo -> submenu de categorias
+                   
                     mostrarCatalogo(catalogo, carrinho, scanner);
                     break;
                 case 2:
